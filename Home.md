@@ -1,5 +1,5 @@
 
-[Architecture & Design](https://github.com/joydipkanjilal/API_Gateway_Microservices/wiki/Architecture-&-Design)
+[Architecture & Design](https://github.com/joydipkanjilal/microservices-api-gateway/wiki/Architecture-&-Design)
 
 [Solution Structure](https://github.com/joydipkanjilal/API_Gateway_Microservices/wiki/Solution-Structure)
 
