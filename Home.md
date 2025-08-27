@@ -1,7 +1,7 @@
 
 [Architecture & Design](https://github.com/joydipkanjilal/microservices-api-gateway/wiki/Architecture-&-Design)
 
-[Solution Structure](https://github.com/joydipkanjilal/API_Gateway_Microservices/wiki/Solution-Structure)
+[Solution Structure](https://github.com/joydipkanjilal/microservices-api-gateway/wiki/Solution-Structure)
 
 [Complete Flow](https://github.com/joydipkanjilal/microservices-api-gateway/wiki/Complete-Flow)
 
