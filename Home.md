@@ -3,5 +3,5 @@
 
 [Solution Structure](https://github.com/joydipkanjilal/API_Gateway_Microservices/wiki/Solution-Structure)
 
-[Complete Flow](https://github.com/joydipkanjilal/API_Gateway_Microservices/wiki/Complete-Flow)
+[Complete Flow](https://github.com/joydipkanjilal/microservices-api-gateway/wiki/Complete-Flow)
 
