@@ -31,16 +31,16 @@
 # System Architecture
 This application leverages an API Gateway to route requests to the appropriate downstream service.
 
-![image](https://github.com/joydipkanjilal/API_Gateway_Microservices/assets/2444379/2af8230d-b2df-42db-9315-eb24d9ffb9d7)
+![image](https://github.com/user-attachments/assets/03c177ad-a31c-4a1f-a01f-b07765cf735c)
 
 Figure 1: The API Gateway in action!
 
 This example application comprises two modules, namely, Product and Customer. There is also a Gateway module which calls the APIs of each of these modules when needed.
 
-![image](https://github.com/joydipkanjilal/API_Gateway_Microservices/assets/2444379/961e5da9-e190-46ee-af90-5bb9624db012)
+![image](https://github.com/user-attachments/assets/d41bc613-9977-4da7-9e2a-85a7e8273c67)
 
 Figure 2: The Customer Module
 
-![image](https://github.com/joydipkanjilal/API_Gateway_Microservices/assets/2444379/5db064b5-e01f-487f-9149-606cba46bd78)
+![image](https://github.com/user-attachments/assets/5cefc198-4c6e-4748-9fbd-bc01dc8e504c)
 
 Figure 3: The Product Module
